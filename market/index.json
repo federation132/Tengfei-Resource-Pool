@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "generatedAt": "2026-12-19T11:28:54.682Z",
+  "packages": [
+    {
+      "id": "course",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-native-v1",
+      "fileName": "course-1.0.0.tfplugin",
+      "sizeBytes": 1435,
+      "sha256": "41d17c9bf25285535142bea9a6b9fdd1a747687491081bcaaa70632caeed822b"
+    },
+    {
+      "id": "qbank",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-native-v1",
+      "fileName": "qbank-1.0.0.tfplugin",
+      "sizeBytes": 1416,
+      "sha256": "79c31e53037bee5f57f182e50920f52a457b9d19106ae096af1b9be03f16d2b8"
+    },
+    {
+      "id": "dictionary",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-native-v1",
+      "fileName": "dictionary-1.0.0.tfplugin",
+      "sizeBytes": 1403,
+      "sha256": "194c51d6b2f278c0bb2f0546643be6017f4bf7e9f0da5030e3f4a50b01ea7501"
+    },
+    {
+      "id": "capsule",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-native-v1",
+      "fileName": "capsule-1.0.0.tfplugin",
+      "sizeBytes": 1442,
+      "sha256": "ec920a59d3ca27e273a5d7cee4cd669aa1e3aaf7e3f45407f5b6fa2c9165f825"
+    },
+    {
+      "id": "pickup",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-native-v1",
+      "fileName": "pickup-1.0.0.tfplugin",
+      "sizeBytes": 1411,
+      "sha256": "b495b2b04da7ed90eac6136284d5edb7243b893e09d87609606644c95fa5b05b"
+    },
+    {
+      "id": "library",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-native-v1",
+      "fileName": "library-1.0.0.tfplugin",
+      "sizeBytes": 1421,
+      "sha256": "8a6a15cdf1b3b4b894f7457aad57a3b26bf183bc6a4b124ef45a2fb705388abd"
+    },
+    {
+      "id": "buildings",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-native-v1",
+      "fileName": "buildings-1.0.0.tfplugin",
+      "sizeBytes": 1365,
+      "sha256": "ed2dbebaa04d4622dd81c391e44996f76086871f050e9a8309490c5acad0397b"
+    },
+    {
+      "id": "hours",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-native-v1",
+      "fileName": "hours-1.0.0.tfplugin",
+      "sizeBytes": 1467,
+      "sha256": "32d5da9c6bd32b2c0b654e0ff0a4bd59699f33e5ab1fdc7870d9021e23694ba1"
+    },
+    {
+      "id": "countdown",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-native-v1",
+      "fileName": "countdown-1.0.0.tfplugin",
+      "sizeBytes": 1405,
+      "sha256": "3564092cb286ddae8df1ea200a66f842b909bf6fa83b690c0ecd8702588ac70d"
+    }
+  ]
+}
