@@ -1,26 +1,8 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1,
-  "generatedAt": "2026-12-19T11:28:54.682Z",
+  "catalogVersion": 2,
+  "generatedAt": "2026-12-28T01:16:00.000Z",
   "packages": [
-    {
-      "id": "course",
-      "versionCode": 1,
-      "versionName": "1.0.0",
-      "runtime": "tengfei-native-v1",
-      "fileName": "course-1.0.0.tfplugin",
-      "sizeBytes": 1435,
-      "sha256": "41d17c9bf25285535142bea9a6b9fdd1a747687491081bcaaa70632caeed822b"
-    },
-    {
-      "id": "qbank",
-      "versionCode": 1,
-      "versionName": "1.0.0",
-      "runtime": "tengfei-native-v1",
-      "fileName": "qbank-1.0.0.tfplugin",
-      "sizeBytes": 1416,
-      "sha256": "79c31e53037bee5f57f182e50920f52a457b9d19106ae096af1b9be03f16d2b8"
-    },
     {
       "id": "dictionary",
       "versionCode": 1,
@@ -83,6 +65,26 @@
       "fileName": "countdown-1.0.0.tfplugin",
       "sizeBytes": 1405,
       "sha256": "3564092cb286ddae8df1ea200a66f842b909bf6fa83b690c0ecd8702588ac70d"
+    },
+    {
+      "id": "weather",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-android-dex-v1",
+      "fileName": "weather-1.0.0.tfplugin",
+      "sizeBytes": 29348,
+      "sha256": "9a05d07090906148e7eb0b3371b81e75572c25453d450faae47f0938ca4325e2",
+      "entryClass": "com.tengfei.plan.plugins.WeatherEntry"
+    },
+    {
+      "id": "todo",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-android-dex-v1",
+      "fileName": "todo-1.0.0.tfplugin",
+      "sizeBytes": 21020,
+      "sha256": "276116641ec2c64f217f941dfdcea13524d664f9851c2baacf9e9cf641f71926",
+      "entryClass": "com.tengfei.plan.ui.todo.TodoEntry"
     }
   ]
 }
