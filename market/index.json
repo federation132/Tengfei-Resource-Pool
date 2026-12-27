@@ -82,8 +82,8 @@
       "versionName": "1.0.0",
       "runtime": "tengfei-android-dex-v1",
       "fileName": "todo-1.0.0.tfplugin",
-      "sizeBytes": 21020,
-      "sha256": "276116641ec2c64f217f941dfdcea13524d664f9851c2baacf9e9cf641f71926",
+      "sizeBytes": 21168,
+      "sha256": "6fc73d887816e9505712c578c7f9aae667f002a4d02089a76c0f97b309902ec6",
       "entryClass": "com.tengfei.plan.ui.todo.TodoEntry"
     }
   ]
