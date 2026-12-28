@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "kind": "theme",
+  "id": "theme_glass",
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "displayName": "液态玻璃",
+  "tagline": "克制的真实模糊与折射，轻量高光、柔和投影，适配明暗与自定义背景。",
+  "engine": "glass",
+  "swatches": [
+    "#A5C8FF",
+    "#B8E1FF",
+    "#CFD8FF",
+    "#FFD8E4",
+    "#7DD3FC",
+    "#D9C8FF"
+  ],
+  "shapes": {
+    "extraSmall": 12.0,
+    "small": 16.0,
+    "medium": 22.0,
+    "large": 26.0,
+    "extraLarge": 32.0
+  },
+  "type": {},
+  "motion": {
+    "spatialDamping": 0.82,
+    "spatialStiffness": 420.0,
+    "effectsDamping": 1.0,
+    "effectsStiffness": 1500.0
+  },
+  "backdrop": {
+    "paperMixDark": 0.18,
+    "paperMixLight": 0.1,
+    "imageDarkTop": 0.48,
+    "imageDarkMiddle": 0.24,
+    "imageDarkBottom": 0.62,
+    "imageLightTop": 0.5,
+    "imageLightMiddle": 0.3,
+    "imageLightBottom": 0.56,
+    "imageDarkLuminance": 0.24,
+    "imageLightLuminance": 0.22,
+    "imageDarkLumScale": 0.24,
+    "imageDarkMidScale": 0.2,
+    "imageDarkBottomScale": 0.18,
+    "imageLightTopScale": 0.22,
+    "imageLightMidScale": 0.2,
+    "imageLightBottomScale": 0.2,
+    "glowPrimaryDark": 0.2,
+    "glowPrimaryLight": 0.14,
+    "glowTertiaryDark": 0.17,
+    "glowTertiaryLight": 0.12
+  },
+  "glass": {
+    "backdropMidAlpha": 0.52,
+    "primaryGlowAlpha": 0.07,
+    "tertiaryGlowAlpha": 0.05,
+    "secondaryGlowAlpha": 0.085,
+    "surfaceBlurDp": 12.0,
+    "strongBlurDp": 20.0,
+    "lensDepthDp": 8.0,
+    "lensRefractionDp": 18.0,
+    "surfaceShadowDp": 6.0,
+    "strongShadowDp": 10.0,
+    "highlightAlpha": 0.07,
+    "quietHighlightAlpha": 0.04,
+    "barBlurDp": 22.0,
+    "barTintAlpha": 0.46,
+    "cardTintAlpha": 0.93,
+    "cardShadowDp": 8.0,
+    "cornerBlurDp": 22.0
+  }
+}

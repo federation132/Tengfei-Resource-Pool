@@ -1,0 +1,441 @@
+{
+  "schema": 1,
+  "kind": "theme",
+  "id": "theme_md3e",
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "displayName": "MD3E 表现力",
+  "tagline": "跟随主题色的表达力圆角、十五级字阶、柔和光晕与漂浮胶囊导航。",
+  "engine": "expressive",
+  "swatches": [
+    "#6750A4",
+    "#00897B",
+    "#D81B60",
+    "#F4511E",
+    "#1E88E5",
+    "#43A047"
+  ],
+  "palette": {
+    "dark": {
+      "primary": [
+        0.0,
+        0.46,
+        0.78
+      ],
+      "onPrimary": [
+        0.0,
+        0.5,
+        0.16
+      ],
+      "primaryContainer": [
+        0.0,
+        0.3,
+        0.3
+      ],
+      "onPrimaryContainer": [
+        0.0,
+        0.42,
+        0.91
+      ],
+      "inversePrimary": [
+        0.0,
+        0.48,
+        0.42
+      ],
+      "secondary": [
+        -22.0,
+        0.24,
+        0.74
+      ],
+      "onSecondary": [
+        -22.0,
+        0.3,
+        0.18
+      ],
+      "secondaryContainer": [
+        -22.0,
+        0.18,
+        0.25
+      ],
+      "onSecondaryContainer": [
+        -22.0,
+        0.3,
+        0.89
+      ],
+      "tertiary": [
+        36.0,
+        0.3,
+        0.78
+      ],
+      "onTertiary": [
+        36.0,
+        0.34,
+        0.2
+      ],
+      "tertiaryContainer": [
+        36.0,
+        0.22,
+        0.29
+      ],
+      "onTertiaryContainer": [
+        36.0,
+        0.34,
+        0.9
+      ],
+      "onBackground": [
+        0.0,
+        0.08,
+        0.94
+      ],
+      "surface": [
+        0.0,
+        0.1,
+        0.09
+      ],
+      "onSurface": [
+        0.0,
+        0.08,
+        0.94
+      ],
+      "surfaceVariant": [
+        0.0,
+        0.12,
+        0.22
+      ],
+      "onSurfaceVariant": [
+        0.0,
+        0.11,
+        0.79
+      ],
+      "inverseSurface": [
+        0.0,
+        0.1,
+        0.92
+      ],
+      "inverseOnSurface": [
+        0.0,
+        0.14,
+        0.15
+      ],
+      "outline": [
+        0.0,
+        0.12,
+        0.6
+      ],
+      "outlineVariant": [
+        0.0,
+        0.12,
+        0.28
+      ],
+      "surfaceBright": [
+        0.0,
+        0.11,
+        0.24
+      ],
+      "surfaceDim": [
+        0.0,
+        0.1,
+        0.065
+      ],
+      "surfaceContainerLowest": [
+        0.0,
+        0.11,
+        0.062
+      ],
+      "surfaceContainerLow": [
+        0.0,
+        0.12,
+        0.135
+      ],
+      "surfaceContainer": [
+        0.0,
+        0.12,
+        0.153
+      ],
+      "surfaceContainerHigh": [
+        0.0,
+        0.12,
+        0.185
+      ],
+      "surfaceContainerHighest": [
+        0.0,
+        0.12,
+        0.225
+      ]
+    },
+    "light": {
+      "primary": [
+        0.0,
+        0.55,
+        0.3
+      ],
+      "onPrimary": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "primaryContainer": [
+        0.0,
+        0.44,
+        0.9
+      ],
+      "onPrimaryContainer": [
+        0.0,
+        0.56,
+        0.24
+      ],
+      "inversePrimary": [
+        0.0,
+        0.46,
+        0.78
+      ],
+      "secondary": [
+        -22.0,
+        0.28,
+        0.3
+      ],
+      "onSecondary": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "secondaryContainer": [
+        -22.0,
+        0.28,
+        0.91
+      ],
+      "onSecondaryContainer": [
+        -22.0,
+        0.38,
+        0.25
+      ],
+      "tertiary": [
+        36.0,
+        0.32,
+        0.32
+      ],
+      "onTertiary": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tertiaryContainer": [
+        36.0,
+        0.3,
+        0.91
+      ],
+      "onTertiaryContainer": [
+        36.0,
+        0.4,
+        0.28
+      ],
+      "onBackground": [
+        0.0,
+        0.16,
+        0.13
+      ],
+      "surface": [
+        0.0,
+        0.18,
+        0.986
+      ],
+      "onSurface": [
+        0.0,
+        0.16,
+        0.13
+      ],
+      "surfaceVariant": [
+        0.0,
+        0.18,
+        0.91
+      ],
+      "onSurfaceVariant": [
+        0.0,
+        0.14,
+        0.36
+      ],
+      "inverseSurface": [
+        0.0,
+        0.14,
+        0.2
+      ],
+      "inverseOnSurface": [
+        0.0,
+        0.12,
+        0.95
+      ],
+      "outline": [
+        0.0,
+        0.15,
+        0.52
+      ],
+      "outlineVariant": [
+        0.0,
+        0.18,
+        0.82
+      ],
+      "surfaceBright": [
+        0.0,
+        0.18,
+        0.995
+      ],
+      "surfaceDim": [
+        0.0,
+        0.18,
+        0.9
+      ],
+      "surfaceContainerLowest": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "surfaceContainerLow": [
+        0.0,
+        0.2,
+        0.963
+      ],
+      "surfaceContainer": [
+        0.0,
+        0.18,
+        0.945
+      ],
+      "surfaceContainerHigh": [
+        0.0,
+        0.18,
+        0.925
+      ],
+      "surfaceContainerHighest": [
+        0.0,
+        0.18,
+        0.9
+      ]
+    }
+  },
+  "shapes": {
+    "extraSmall": 12.0,
+    "small": 16.0,
+    "medium": 22.0,
+    "large": 30.0,
+    "extraLarge": 38.0
+  },
+  "type": {
+    "displayLarge": {
+      "size": 44.0,
+      "lineHeight": 52.0,
+      "letterSpacing": -0.5,
+      "weight": 500
+    },
+    "displayMedium": {
+      "size": 38.0,
+      "lineHeight": 46.0,
+      "letterSpacing": -0.35,
+      "weight": 500
+    },
+    "displaySmall": {
+      "size": 32.0,
+      "lineHeight": 40.0,
+      "letterSpacing": -0.25,
+      "weight": 500
+    },
+    "headlineLarge": {
+      "size": 30.0,
+      "lineHeight": 38.0,
+      "letterSpacing": -0.2,
+      "weight": 500
+    },
+    "headlineMedium": {
+      "size": 26.0,
+      "lineHeight": 34.0,
+      "letterSpacing": 0.0,
+      "weight": 500
+    },
+    "headlineSmall": {
+      "size": 23.0,
+      "lineHeight": 30.0,
+      "letterSpacing": 0.0,
+      "weight": 500
+    },
+    "titleLarge": {
+      "size": 22.0,
+      "lineHeight": 29.0,
+      "letterSpacing": 0.0,
+      "weight": 500
+    },
+    "titleMedium": {
+      "size": 16.0,
+      "lineHeight": 23.0,
+      "letterSpacing": 0.0,
+      "weight": 500
+    },
+    "titleSmall": {
+      "size": 14.0,
+      "lineHeight": 20.0,
+      "letterSpacing": 0.0,
+      "weight": 500
+    },
+    "bodyLarge": {
+      "size": 16.0,
+      "lineHeight": 25.0,
+      "letterSpacing": 0.0,
+      "weight": 400
+    },
+    "bodyMedium": {
+      "size": 15.0,
+      "lineHeight": 23.0,
+      "letterSpacing": 0.0,
+      "weight": 400
+    },
+    "bodySmall": {
+      "size": 13.0,
+      "lineHeight": 19.0,
+      "letterSpacing": 0.0,
+      "weight": 400
+    },
+    "labelLarge": {
+      "size": 14.0,
+      "lineHeight": 20.0,
+      "letterSpacing": 0.0,
+      "weight": 500
+    },
+    "labelMedium": {
+      "size": 12.0,
+      "lineHeight": 17.0,
+      "letterSpacing": 0.0,
+      "weight": 500
+    },
+    "labelSmall": {
+      "size": 11.0,
+      "lineHeight": 16.0,
+      "letterSpacing": 0.2,
+      "weight": 500
+    }
+  },
+  "motion": {
+    "spatialDamping": 0.78,
+    "spatialStiffness": 380.0,
+    "effectsDamping": 1.0,
+    "effectsStiffness": 1400.0
+  },
+  "backdrop": {
+    "paperMixDark": 0.2,
+    "paperMixLight": 0.12,
+    "imageDarkTop": 0.48,
+    "imageDarkMiddle": 0.24,
+    "imageDarkBottom": 0.62,
+    "imageLightTop": 0.5,
+    "imageLightMiddle": 0.3,
+    "imageLightBottom": 0.56,
+    "imageDarkLuminance": 0.24,
+    "imageLightLuminance": 0.22,
+    "imageDarkLumScale": 0.24,
+    "imageDarkMidScale": 0.2,
+    "imageDarkBottomScale": 0.18,
+    "imageLightTopScale": 0.22,
+    "imageLightMidScale": 0.2,
+    "imageLightBottomScale": 0.2,
+    "glowPrimaryDark": 0.2,
+    "glowPrimaryLight": 0.14,
+    "glowTertiaryDark": 0.17,
+    "glowTertiaryLight": 0.12
+  }
+}

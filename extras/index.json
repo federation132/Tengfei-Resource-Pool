@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "generatedAt": "2026-12-28T22:55:00+08:00",
+  "packages": [
+    {
+      "id": "font_misans",
+      "kind": "font",
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "name": "MiSans 可变字体",
+      "summary": "小米官方 MiSans VF，单文件 wght 150–700，按实际字重轴渲染；下载后可在外观与文字的字体中选择，移除即回退系统字体。",
+      "path": "fonts/misans-vf.ttf",
+      "sizeBytes": 20093424,
+      "sha256": "0ddef90648998900175cfdca9a6f087a2544c182f130b0ad4f7e94a03a115e79"
+    },
+    {
+      "id": "theme_md3e",
+      "kind": "theme",
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "name": "MD3E 表现力",
+      "summary": "按主题色实时生成 29 个配色角色；圆角阶梯 12–38dp、15 级字阶与轻快弹簧动效，下载后手动在外观风格中启用。",
+      "path": "themes/md3e.json",
+      "sizeBytes": 7531,
+      "sha256": "ccbe899d5306124379d285a5f6415b7c1972a6f36d39a1703075493a25ed4bf1"
+    },
+    {
+      "id": "theme_glass",
+      "kind": "theme",
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "name": "液态玻璃",
+      "summary": "可下载的玻璃渲染配方：真实模糊、折射与镜片高光，降低模糊半径和高光强度，投影更轻；下载后手动启用。",
+      "path": "themes/glass.json",
+      "sizeBytes": 1766,
+      "sha256": "9909b881ea7db4303a898e443d0cc33aad8fefd9ac8fb45fadca0ee0bb104aa1"
+    }
+  ]
+}
