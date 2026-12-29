@@ -1,8 +1,78 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 3,
-  "generatedAt": "2026-12-28T01:47:00.000Z",
+  "catalogVersion": 4,
+  "generatedAt": "2026-12-29T12:37:26Z",
   "packages": [
+    {
+      "id": "dictionary",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-android-dex-v1",
+      "fileName": "dictionary-1.0.0.tfplugin",
+      "sizeBytes": 45605,
+      "sha256": "d1bac1147e632ee1395e3a3b9a89d5cfb77980abe9b73e103be9345f40bdd8ec",
+      "entryClass": "com.tengfei.plan.plugins.DictionaryEntry"
+    },
+    {
+      "id": "capsule",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-android-dex-v1",
+      "fileName": "capsule-1.0.0.tfplugin",
+      "sizeBytes": 57502,
+      "sha256": "ac0efda5c9077e143173b99355a080d7d6eb78a9f81f63549834ac57585caeeb",
+      "entryClass": "com.tengfei.plan.plugins.CapsuleEntry"
+    },
+    {
+      "id": "pickup",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-android-dex-v1",
+      "fileName": "pickup-1.0.0.tfplugin",
+      "sizeBytes": 10903,
+      "sha256": "adffbc83ed0849a75bb769449612a98d265b740e887d1ef14e8635ab6dff94e5",
+      "entryClass": "com.tengfei.plan.plugins.PickupEntry"
+    },
+    {
+      "id": "library",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-android-dex-v1",
+      "fileName": "library-1.0.0.tfplugin",
+      "sizeBytes": 30863,
+      "sha256": "e9cb35eafa43258847958e09fcf160d9f7ed80a569ed2f1970fed764eaadba37",
+      "entryClass": "com.tengfei.plan.plugins.LibraryEntry"
+    },
+    {
+      "id": "buildings",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-android-dex-v1",
+      "fileName": "buildings-1.0.0.tfplugin",
+      "sizeBytes": 61165,
+      "sha256": "ab7044f5e32b7f9ca068ffeff0ec03cf360a8140740a17fc53c119c79a3c45ba",
+      "entryClass": "com.tengfei.plan.plugins.BuildingsEntry"
+    },
+    {
+      "id": "hours",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-android-dex-v1",
+      "fileName": "hours-1.0.0.tfplugin",
+      "sizeBytes": 14185,
+      "sha256": "6863ad1e59dc3b9b504242a7716ed81c42291378bc3f40cff0e39f7f7ccbb7eb",
+      "entryClass": "com.tengfei.plan.plugins.HoursEntry"
+    },
+    {
+      "id": "countdown",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-android-dex-v1",
+      "fileName": "countdown-1.0.0.tfplugin",
+      "sizeBytes": 24611,
+      "sha256": "f62063f3c15f07818f458addd3437d88e2491c82df9c846810250665b43bed5a",
+      "entryClass": "com.tengfei.plan.plugins.CountdownEntry"
+    },
     {
       "id": "weather",
       "versionCode": 1,
