@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 4,
-  "generatedAt": "2026-12-29T12:37:26Z",
+  "catalogVersion": 5,
+  "generatedAt": "2026-12-29T13:57:23Z",
   "packages": [
     {
       "id": "dictionary",
@@ -19,8 +19,8 @@
       "versionName": "1.0.0",
       "runtime": "tengfei-android-dex-v1",
       "fileName": "capsule-1.0.0.tfplugin",
-      "sizeBytes": 57502,
-      "sha256": "ac0efda5c9077e143173b99355a080d7d6eb78a9f81f63549834ac57585caeeb",
+      "sizeBytes": 57856,
+      "sha256": "e33b2e147969bb18543ac9783d43cd6c9fd3d46240e7f1c4506b0b68655db64e",
       "entryClass": "com.tengfei.plan.plugins.CapsuleEntry"
     },
     {
@@ -39,8 +39,8 @@
       "versionName": "1.0.0",
       "runtime": "tengfei-android-dex-v1",
       "fileName": "library-1.0.0.tfplugin",
-      "sizeBytes": 30863,
-      "sha256": "e9cb35eafa43258847958e09fcf160d9f7ed80a569ed2f1970fed764eaadba37",
+      "sizeBytes": 30440,
+      "sha256": "26f5fbb6f86990699cc32925da88da0f736ce0adcefe54d7789d867251545607",
       "entryClass": "com.tengfei.plan.plugins.LibraryEntry"
     },
     {
