@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "catalogVersion": 6,
-  "generatedAt": "2027-01-01T07:02:21.000Z",
+  "catalogVersion": 7,
+  "generatedAt": "2027-01-01T10:22:53.000Z",
   "apps": [
     {
       "id": "dictionary",
@@ -61,6 +61,12 @@
       "id": "breathe",
       "title": "呼吸节拍",
       "summary": "跟随节奏缓慢呼吸，可暂停的本地放松小工具",
+      "category": "TOOLS"
+    },
+    {
+      "id": "screen_timeout",
+      "title": "防熄屏",
+      "summary": "打开指定软件时延长亮屏，离开后自动恢复",
       "category": "TOOLS"
     }
   ],
@@ -219,6 +225,21 @@
       "notes": [
         "新增可直接下载的「呼吸节拍」应用：提供方箱呼吸、舒缓延长呼气、均匀慢呼吸三种节奏，跟随文字和倒计时循环引导，可暂停、继续或重新开始。",
         "练习状态只留在当前页面，不上传；不需要麦克风、传感器或额外权限，不测量血氧或心率，也不替代医疗建议。"
+      ]
+    },
+    {
+      "id": "screen_timeout",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-android-dex-v1",
+      "fileName": "screen_timeout-1.0.0.tfplugin",
+      "sizeBytes": 41036,
+      "sha256": "916ea0c74042cdc8190fb6c9105a8cf6cb47a9f417aad519feeef6ff6faa3c97",
+      "entryClass": "com.tengfei.plan.plugins.ScreenTimeoutEntry",
+      "publishedAt": "2027-01-01",
+      "notes": [
+        "防熄屏改为可选外置应用：在应用市场按需获取或移除。选择要延长亮屏的应用与时长，打开已选应用时临时调整系统自动熄屏时长，离开后恢复；也可在功能内一键把系统自动熄屏恢复为 15 秒。修改系统设置与使用情况访问由你自行授权。",
+        "移除只删除下载的应用包，停止保护并恢复进入前的系统时长；已选的监听应用与时长等本机配置保留，重新获取后可以继续使用。"
       ]
     }
   ]
