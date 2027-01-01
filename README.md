@@ -4,9 +4,10 @@
 
 ## 目录 1：应用市场 `market/`
 
-- `market/index.json` 与 `market/index.json.sig`：目录版本 **3**，生成于 `2026-12-28T01:47:00.000Z`。签名是目录原始字节的分离式 ECDSA P-256 / SHA-256 签名（DER 后 Base64）。
-- 当前只列出两项按需下载的真实 dex 插件：`weather`（天气，29,348 字节，SHA-256 `9a05d07090906148e7eb0b3371b81e75572c25453d450faae47f0938ca4325e2`）与 `todo`（微软 To Do，43,028 字节，SHA-256 `ddde52610c0130effb0e5fd451dfb264fb3ba8a29af340799c3a1a1ae89b314fb5`），均声明 `tengfei-android-dex-v1`。
-- `market/packages/<id>/<id>-<versionName>.tfplugin` 为已签名的插件容器；旧版本遗留的文件保留在目录树下，但不被发现，不表示当前启用。客户端必须以当前签名目录为准，不直接按文件名手工安装。
+- `market/index.json` 与 `market/index.json.sig`：目录版本 **6**、`schemaVersion: 2`，生成于 `2027-01-01T07:02:21.000Z`。签名是目录原始字节的分离式 ECDSA P-256 / SHA-256 签名（DER 后 Base64）；应用固定信任的公钥验签后读取签名内的应用名称、分类、发布日期、更新说明与历史版本。
+- 当前目录列出 **10 款应用、11 个不可变版本归档**：原有 `dictionary`、`capsule`、`pickup`、`library`、`buildings`、`hours`、`countdown`、`weather`、`todo` 各 1.0.0，另保留 `pickup` 1.0.0 并提供 1.1.0 更新（新增复制驿站编号），以及全新应用 `breathe`「呼吸节拍」1.0.0（三种节奏、暂停继续、本地提示）。所有包均声明 `tengfei-android-dex-v1`，包含实际可执行 DEX；不是任意第三方 APK 商店，也不是运行远程 Kotlin 源码。
+- `market/packages/<id>/<id>-<versionName>.tfplugin` 为各版本的归档容器，精确字节数、SHA-256、入口与新版的发布日期/更新说明都以 `schemaVersion: 2` 的已签名目录为准。历史版本文件继续留在原路径，永久可下载；当前目录旧 `course`/`qbank` 遗留文件不列出。客户端不得把未签名文件、目录未列出的旧文件或历史版冒充最新版。
+- 目录摘要与验签为兼容旧目录继续支持 schema 1；当前发布端只写 schema 2。新增应用无需更新宿主，由已验签的 DEX 经受控加载器运行。
 
 ## 目录 2：可选字体与主题 `extras/`
 

@@ -1,7 +1,69 @@
 {
-  "schemaVersion": 1,
-  "catalogVersion": 5,
-  "generatedAt": "2026-12-29T13:57:23Z",
+  "schemaVersion": 2,
+  "catalogVersion": 6,
+  "generatedAt": "2027-01-01T07:02:21.000Z",
+  "apps": [
+    {
+      "id": "dictionary",
+      "title": "英语词典",
+      "summary": "词义、例句与收藏",
+      "category": "STUDY"
+    },
+    {
+      "id": "capsule",
+      "title": "时光胶囊",
+      "summary": "写给未来，到期再打开",
+      "category": "CAMPUS"
+    },
+    {
+      "id": "pickup",
+      "title": "取快递",
+      "summary": "拼多多驿站取件入口",
+      "category": "CAMPUS"
+    },
+    {
+      "id": "library",
+      "title": "资料库",
+      "summary": "课程文件、标签与最近打开",
+      "category": "CAMPUS"
+    },
+    {
+      "id": "buildings",
+      "title": "教学楼",
+      "summary": "A/B/C/D · 选楼与楼层",
+      "category": "CAMPUS"
+    },
+    {
+      "id": "hours",
+      "title": "营业与热水",
+      "summary": "超市、图文、饮用水与洗澡时间",
+      "category": "CAMPUS"
+    },
+    {
+      "id": "countdown",
+      "title": "倒计时",
+      "summary": "多个重要日期合并显示",
+      "category": "TOOLS"
+    },
+    {
+      "id": "weather",
+      "title": "天气与穿衣",
+      "summary": "城市天气、定位与穿衣建议",
+      "category": "TOOLS"
+    },
+    {
+      "id": "todo",
+      "title": "微软 To Do",
+      "summary": "只读同步待办与完成项",
+      "category": "TOOLS"
+    },
+    {
+      "id": "breathe",
+      "title": "呼吸节拍",
+      "summary": "跟随节奏缓慢呼吸，可暂停的本地放松小工具",
+      "category": "TOOLS"
+    }
+  ],
   "packages": [
     {
       "id": "dictionary",
@@ -11,7 +73,11 @@
       "fileName": "dictionary-1.0.0.tfplugin",
       "sizeBytes": 45605,
       "sha256": "d1bac1147e632ee1395e3a3b9a89d5cfb77980abe9b73e103be9345f40bdd8ec",
-      "entryClass": "com.tengfei.plan.plugins.DictionaryEntry"
+      "entryClass": "com.tengfei.plan.plugins.DictionaryEntry",
+      "publishedAt": "2026-12-29",
+      "notes": [
+        "1.0.0 首个归档版本，保留原有词典功能。"
+      ]
     },
     {
       "id": "capsule",
@@ -21,7 +87,26 @@
       "fileName": "capsule-1.0.0.tfplugin",
       "sizeBytes": 57856,
       "sha256": "e33b2e147969bb18543ac9783d43cd6c9fd3d46240e7f1c4506b0b68655db64e",
-      "entryClass": "com.tengfei.plan.plugins.CapsuleEntry"
+      "entryClass": "com.tengfei.plan.plugins.CapsuleEntry",
+      "publishedAt": "2026-12-29",
+      "notes": [
+        "1.0.0 首个归档版本，保留原有胶囊功能。"
+      ]
+    },
+    {
+      "id": "pickup",
+      "versionCode": 2,
+      "versionName": "1.1.0",
+      "runtime": "tengfei-android-dex-v1",
+      "fileName": "pickup-1.1.0.tfplugin",
+      "sizeBytes": 22468,
+      "sha256": "e16e2f530477d2bf83d5c46e8738a17fe5507643b1af5ce00011f413590feb3a",
+      "entryClass": "com.tengfei.plan.plugins.PickupEntry",
+      "publishedAt": "2027-01-01",
+      "notes": [
+        "取快递页面新增「复制驿站编号」按钮，可直接复制 A052039327，不需要打开微信或复制整段链接。",
+        "保留复制取件链接、打开微信与发送到微信入口；仅在本机复制，不自动读取或查询取件码，仍不索取新权限。"
+      ]
     },
     {
       "id": "pickup",
@@ -31,7 +116,11 @@
       "fileName": "pickup-1.0.0.tfplugin",
       "sizeBytes": 10903,
       "sha256": "adffbc83ed0849a75bb769449612a98d265b740e887d1ef14e8635ab6dff94e5",
-      "entryClass": "com.tengfei.plan.plugins.PickupEntry"
+      "entryClass": "com.tengfei.plan.plugins.PickupEntry",
+      "publishedAt": "2026-12-29",
+      "notes": [
+        "1.0.0 首个取件入口版本：支持复制取件链接、打开微信与发送到微信。"
+      ]
     },
     {
       "id": "library",
@@ -41,7 +130,11 @@
       "fileName": "library-1.0.0.tfplugin",
       "sizeBytes": 30440,
       "sha256": "26f5fbb6f86990699cc32925da88da0f736ce0adcefe54d7789d867251545607",
-      "entryClass": "com.tengfei.plan.plugins.LibraryEntry"
+      "entryClass": "com.tengfei.plan.plugins.LibraryEntry",
+      "publishedAt": "2026-12-29",
+      "notes": [
+        "1.0.0 首个归档版本，保留原有资料库功能。"
+      ]
     },
     {
       "id": "buildings",
@@ -51,7 +144,11 @@
       "fileName": "buildings-1.0.0.tfplugin",
       "sizeBytes": 61165,
       "sha256": "ab7044f5e32b7f9ca068ffeff0ec03cf360a8140740a17fc53c119c79a3c45ba",
-      "entryClass": "com.tengfei.plan.plugins.BuildingsEntry"
+      "entryClass": "com.tengfei.plan.plugins.BuildingsEntry",
+      "publishedAt": "2026-12-29",
+      "notes": [
+        "1.0.0 首个归档版本，保留原有教学楼功能。"
+      ]
     },
     {
       "id": "hours",
@@ -61,7 +158,11 @@
       "fileName": "hours-1.0.0.tfplugin",
       "sizeBytes": 14185,
       "sha256": "6863ad1e59dc3b9b504242a7716ed81c42291378bc3f40cff0e39f7f7ccbb7eb",
-      "entryClass": "com.tengfei.plan.plugins.HoursEntry"
+      "entryClass": "com.tengfei.plan.plugins.HoursEntry",
+      "publishedAt": "2026-12-29",
+      "notes": [
+        "1.0.0 首个归档版本，保留原有营业与热水功能。"
+      ]
     },
     {
       "id": "countdown",
@@ -71,7 +172,11 @@
       "fileName": "countdown-1.0.0.tfplugin",
       "sizeBytes": 24611,
       "sha256": "f62063f3c15f07818f458addd3437d88e2491c82df9c846810250665b43bed5a",
-      "entryClass": "com.tengfei.plan.plugins.CountdownEntry"
+      "entryClass": "com.tengfei.plan.plugins.CountdownEntry",
+      "publishedAt": "2026-12-29",
+      "notes": [
+        "1.0.0 首个归档版本，保留原有倒计时功能。"
+      ]
     },
     {
       "id": "weather",
@@ -81,7 +186,11 @@
       "fileName": "weather-1.0.0.tfplugin",
       "sizeBytes": 29348,
       "sha256": "9a05d07090906148e7eb0b3371b81e75572c25453d450faae47f0938ca4325e2",
-      "entryClass": "com.tengfei.plan.plugins.WeatherEntry"
+      "entryClass": "com.tengfei.plan.plugins.WeatherEntry",
+      "publishedAt": "2026-12-29",
+      "notes": [
+        "1.0.0 首个归档版本，保留原有天气与穿衣功能。"
+      ]
     },
     {
       "id": "todo",
@@ -91,7 +200,26 @@
       "fileName": "todo-1.0.0.tfplugin",
       "sizeBytes": 43028,
       "sha256": "ddde52610c0130effb0e5fd451dfb264fb3ba8a29af340799c1a1ae89b314fb5",
-      "entryClass": "com.tengfei.plan.ui.todo.TodoEntry"
+      "entryClass": "com.tengfei.plan.ui.todo.TodoEntry",
+      "publishedAt": "2026-12-29",
+      "notes": [
+        "1.0.0 首个归档版本，保留原有 To Do 功能。"
+      ]
+    },
+    {
+      "id": "breathe",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "runtime": "tengfei-android-dex-v1",
+      "fileName": "breathe-1.0.0.tfplugin",
+      "sizeBytes": 22468,
+      "sha256": "e16e2f530477d2bf83d5c46e8738a17fe5507643b1af5ce00011f413590feb3a",
+      "entryClass": "com.tengfei.plan.plugins.BreatheEntry",
+      "publishedAt": "2027-01-01",
+      "notes": [
+        "新增可直接下载的「呼吸节拍」应用：提供方箱呼吸、舒缓延长呼气、均匀慢呼吸三种节奏，跟随文字和倒计时循环引导，可暂停、继续或重新开始。",
+        "练习状态只留在当前页面，不上传；不需要麦克风、传感器或额外权限，不测量血氧或心率，也不替代医疗建议。"
+      ]
     }
   ]
 }
